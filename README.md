@@ -18,11 +18,11 @@ My work focuses on:
 
 ## 🚀 Currently Working On
 
-- Football Action Analysis & AI Commentary Platform
-- Explainable AI Research
-- Computer Vision Applications
-- Reinforcement Learning Systems
-- Production ML Pipelines
+- RAG-based requirements clarification with retrieval and a validator agent (SW403)
+- Reinforcement learning for adaptive capacity scaling in AI inference systems (DSAI 402)
+- Plant-disease detection with computer vision
+- Explainable AI for medical imaging
+- End-to-end ML deployment with FastAPI, Docker and CI
 
 ---
 
@@ -58,6 +58,8 @@ Git • GitHub • Docker • Jupyter • VS Code
 ### ⚽ Football Action Analysis & Commentary Platform
 AI-powered football analysis system using Computer Vision and Large Language Models to generate match insights and automated commentary.
 
+[View the repository →](https://github.com/mahmoudtarek118/Football-AI-Commentator)
+
 ### ❤️ Heart Attack Prediction with Explainable AI
 Built an interpretable healthcare AI pipeline using CatBoost, XGBoost, SHAP, LIME, PDP, ICE, and LOFO.
 
@@ -66,6 +68,8 @@ CNN-based medical imaging system achieving high diagnostic performance on chest 
 
 ### 🤖 Robot Path Planning using Reinforcement Learning
 Q-Learning agent for autonomous navigation in grid environments.
+
+[View the repository →](https://github.com/mahmoudtarek118/Reinforcement_Learning_Visualizer)
 
 ### 💳 Credit Card Fraud Detection
 Cost-sensitive machine learning pipeline with explainability techniques for fraud analysis.
@@ -88,15 +92,15 @@ BERT-enhanced search engine with improved ranking performance.
 
 ## 📈 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mahmoudtarek118&show_icons=true)
+![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mahmoudtarek118&theme=default)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mahmoudtarek118&layout=compact)
+![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mahmoudtarek118&theme=default)
 
 ---
 
 ## 🌐 Connect With Me
 
-- LinkedIn: [https://linkedin.com/in/YOUR_LINKEDIN](https://www.linkedin.com/in/mahmoud-tarek-118zc/)
+- LinkedIn: [https://www.linkedin.com/in/mahmoud-tarek-118zc/](https://www.linkedin.com/in/mahmoud-tarek-118zc/)
 - Email: mahmoudtarek118@gmail.com
 
 ---
