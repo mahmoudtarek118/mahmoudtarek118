@@ -60,22 +60,20 @@ AI-powered football analysis system using Computer Vision and Large Language Mod
 
 [View the repository →](https://github.com/mahmoudtarek118/Football-AI-Commentator)
 
-### ❤️ Heart Attack Prediction with Explainable AI
-Built an interpretable healthcare AI pipeline using CatBoost, XGBoost, SHAP, LIME, PDP, ICE, and LOFO.
+### 🔬 Explainable ML for Breast Cancer Diagnosis (WDBC)
+Explainable machine learning for breast cancer diagnosis on the WDBC dataset: model comparison with SHAP, LIME, PDP and ICE.
 
-### 🫁 Chest X-Ray Pneumonia Detection
-CNN-based medical imaging system achieving high diagnostic performance on chest X-ray datasets.
+[View the repository →](https://github.com/mohamed-7oda/Explainable-Machine-Learning-for-Breast-Cancer-Diagnosis)
 
 ### 🤖 Robot Path Planning using Reinforcement Learning
 Q-Learning agent for autonomous navigation in grid environments.
 
 [View the repository →](https://github.com/mahmoudtarek118/Reinforcement_Learning_Visualizer)
 
-### 💳 Credit Card Fraud Detection
-Cost-sensitive machine learning pipeline with explainability techniques for fraud analysis.
-
 ### 🔍 Semantic Search Engine
-BERT-enhanced search engine with improved ranking performance.
+TF-IDF semantic search with cosine-similarity ranking and query preprocessing, built for DSAI 201.
+
+[View the repository →](https://github.com/mahmoudtarek118/Search-Engine-Using-NLP-and-TF-IDF)
 
 ---
 
